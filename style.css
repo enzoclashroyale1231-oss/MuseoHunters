@@ -42,9 +42,8 @@
 .menu {
     transition: 0.3s;
     display: none;
-    right: 5px;
-    top: -50px;
-    margin: 50px;
+    right: 10px;
+    top: 50px;
     background-color: rgba(0, 206, 206, 0.744);
     color:  rgb(0, 10, 14);
     z-index: 10;
