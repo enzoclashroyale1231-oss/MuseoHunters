@@ -1,0 +1,206 @@
+.barra-superior {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+    width: auto;
+    background-color: rgba(0, 52, 85, 0.5);
+    border-radius: 10px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+    position: sticky;
+    top: 0;
+    margin-top: 3px;
+    z-index: 10;
+    
+}
+
+.barra-superior h1 {
+
+    color: white;
+    font-size: 30px;
+    margin: 0;
+    margin-left: 5px;
+
+}
+
+.boton-menu {
+
+    cursor: pointer;
+    margin: 8px;
+    display: flex;
+    font-size: 25px;
+    color: aqua;
+    padding-right: 5px;
+    transition: 0.3s;
+
+}
+
+.menu {
+    transition: 0.3s;
+    display: none;
+    right: 5px;
+    top: -50px;
+    margin: 50px;
+    background-color: rgba(0, 206, 206, 0.744);
+    color:  rgb(0, 10, 14);
+    z-index: 10;
+    position: absolute;
+    border-radius: 20px;
+    text-align: center;
+    padding: 5px;
+    box-shadow: 5px 10px rgba(0, 0, 0, 0.406);
+
+    
+}
+
+.menu p{
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.menu p:hover {
+    padding: 3px;
+    border: 5px solid white;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    color: rgba(8, 0, 255, 0.852);
+}
+
+.menu:hover{
+    background-color: rgba(0, 255, 119, 0.744);
+    color:  rgb(199, 203, 205);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.boton-menu:hover {
+
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.046)
+
+}
+
+.servidores {
+
+    font-style: initial;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    z-index: 1;
+
+}
+
+.servidor {
+
+    text-align: center;
+    overflow: auto;
+    box-sizing: border-box;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.80);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.80);
+    border-radius: 12px;
+    transition: 0.6s;
+
+}
+
+.encabezado {
+
+    font-size: 30px;
+    text-align: center;
+    font-style: inherit;
+    color: white;
+
+}
+
+h2 {
+
+    text-align: center;
+    color: white;
+
+}
+
+a{
+
+    display: inline-block;
+    padding: 5px;
+    text-decoration: none;
+    background-color: rgb(0, 246, 250);
+    border-radius: 15px;
+    color: black;
+    transition: 0.6s;
+
+}
+
+a:hover {
+
+    background-color: rgb(0, 104, 104);
+    box-shadow: 0 2.5px 5px rgba(0, 0, 0, 0.70);
+
+}
+
+.encabezado p{
+
+    margin-top: 0;
+    margin-bottom: 20px;
+
+}
+
+body {
+
+    background: linear-gradient(135deg, #080b12, #101c2e);
+
+}
+
+.servidor:hover {
+
+    transform: translateY(-20px);
+    box-shadow: 0 25px 35px rgba(0, 0, 0, 0.80);
+
+}
+
+.informacion {
+
+    margin-top: 100px;
+    background-color: rgba(0, 38, 128, 0.596);
+    font-size: 20px;
+    border-radius: 100px;
+    color: rgb(255, 253, 253);
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+    
+}
+
+.informacion h2{
+    color: rgb(250, 248, 248);
+}
+
+.espacio1 {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    height: 4px;
+    width: auto;
+    background-color: white;
+    
+}
+
+.espacio2 {
+    margin-top: 100px;
+    height: 4px;
+    width: auto;
+    background-color: white;
+    margin-bottom: 50px;
+    
+}
